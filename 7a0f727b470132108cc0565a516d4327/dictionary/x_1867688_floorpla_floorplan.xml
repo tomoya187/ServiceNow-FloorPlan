@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="10400b37470132108cc0565a516d436b" label="Floorplan" max_length="40" name="x_1867688_floorpla_floorplan" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="255" name="description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Image URL" mandatory="true" max_length="500" name="image_url" type="string"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Floorplan Name" mandatory="true" max_length="100" name="name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="600" label="Image Height (px)" max_length="10" name="height" type="string"/>
+        <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" default="800" label="Image Width (px)" max_length="10" name="width" type="string"/>
+    </element>
+</database>
