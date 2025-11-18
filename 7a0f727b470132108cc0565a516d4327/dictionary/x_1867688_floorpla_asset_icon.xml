@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="98408bfb470132108cc0565a516d43b2" label="Asset Icon" max_length="40" name="x_1867688_floorpla_asset_icon" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="255" name="description" type="string"/>
+        <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Asset Category" mandatory="true" max_length="100" name="asset_category" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Subcategory" max_length="100" name="subcategory" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Icon URL" mandatory="true" max_length="500" name="icon_url" type="string"/>
+    </element>
+</database>

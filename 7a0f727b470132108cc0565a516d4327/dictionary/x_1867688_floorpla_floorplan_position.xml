@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="6c408bfb470132108cc0565a516d43f9" label="Floorplan Position" max_length="40" name="x_1867688_floorpla_floorplan_position" type="collection">
+        <element attributes="encode_utf8=false" label="Asset" max_length="32" name="asset_ref" reference="cmdb_ci" type="reference"/>
+        <element attributes="encode_utf8=false" label="User" max_length="32" name="user_ref" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Custom Label" max_length="100" name="label_text" type="string"/>
+        <element attributes="encode_utf8=false" display="true" label="Floorplan" mandatory="true" max_length="32" name="floorplan" reference="x_1867688_floorpla_floorplan" type="reference"/>
+        <element label="X Position" mandatory="true" max_length="40" name="x_position" type="integer"/>
+        <element label="Y Position" mandatory="true" max_length="40" name="y_position" type="integer"/>
+        <element choice="1" label="Item Type" mandatory="true" max_length="40" name="item_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="User" sequence="0" value="user"/>
+                <element inactive_on_update="false" label="Asset" sequence="1" value="asset"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Custom Icon URL" max_length="500" name="icon_url" type="string"/>
+        <index name="index">
+            <element name="asset_ref"/>
+        </index>
+        <index name="index2">
+            <element name="floorplan"/>
+        </index>
+        <index name="index3">
+            <element name="user_ref"/>
+        </index>
+    </element>
+</database>

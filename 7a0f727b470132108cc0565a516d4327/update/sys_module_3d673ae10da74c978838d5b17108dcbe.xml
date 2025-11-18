@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "name": "x-1867688-floorplan-as",
+  "version": "1.0.0",
+  "description": "[BUILD AGENT GENERATED]:  An interactive floorplan application that tracks users and assets with visual positioning, drag-and-drop editing, and detailed information popups",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "now-sdk build",
+    "deploy": "now-sdk install",
+    "transform": "now-sdk transform",
+    "types": "now-sdk dependencies"
+  },
+  "devDependencies": {
+    "@servicenow/sdk": "4.0.2",
+    "@servicenow/glide": "26.0.1",
+    "eslint": "8.50.0",
+    "@servicenow/eslint-plugin-sdk-app-plugin": "4.0.2"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_1867688_floorpla/x-1867688-floorplan-as/1.0.0/package.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-13 15:41:09</sys_created_on>
+        <sys_id>3d673ae10da74c978838d5b17108dcbe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1867688_floorpla/x-1867688-floorplan-as/1.0.0/package.json</sys_name>
+        <sys_package display_value="Floorplan As" source="x_1867688_floorpla">7a0f727b470132108cc0565a516d4327</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Floorplan As">7a0f727b470132108cc0565a516d4327</sys_scope>
+        <sys_update_name>sys_module_3d673ae10da74c978838d5b17108dcbe</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-13 15:41:09</sys_updated_on>
+    </sys_module>
+</record_update>

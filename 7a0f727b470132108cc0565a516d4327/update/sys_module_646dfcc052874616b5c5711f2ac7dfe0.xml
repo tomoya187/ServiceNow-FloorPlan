@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:aeb79712-3ed2-4b9a-bad0-2270af2b70ef",
+  "metadata": {
+    "timestamp": "2025-11-17T16:22:08.610Z",
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.0.2",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "x-1867688-floorplan-as",
+      "version": "1.0.0",
+      "bom-ref": "pkg:servicenow/x-1867688-floorplan-as@1.0.0?sys_scope_id=7a0f727b470132108cc0565a516d4327",
+      "description": "[BUILD AGENT GENERATED]:  An interactive floorplan application that tracks users and assets with visual positioning, drag-and-drop editing, and detailed information popups",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/x-1867688-floorplan-as@1.0.0?sys_scope_id=7a0f727b470132108cc0565a516d4327"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/x-1867688-floorplan-as@1.0.0?sys_scope_id=7a0f727b470132108cc0565a516d4327"
+    }
+  ]
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_1867688_floorpla/x-1867688-floorplan-as/1.0.0/bom.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-13 15:41:09</sys_created_on>
+        <sys_id>646dfcc052874616b5c5711f2ac7dfe0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1867688_floorpla/x-1867688-floorplan-as/1.0.0/bom.json</sys_name>
+        <sys_package display_value="Floorplan As" source="x_1867688_floorpla">7a0f727b470132108cc0565a516d4327</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Floorplan As">7a0f727b470132108cc0565a516d4327</sys_scope>
+        <sys_update_name>sys_module_646dfcc052874616b5c5711f2ac7dfe0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-13 15:41:09</sys_updated_on>
+    </sys_module>
+</record_update>
